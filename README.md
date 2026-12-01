@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> You become what you repeatedly do.
+> The journey matters as much as the destination.
 <!--QUOTE_END-->
 
 Languages and Tools
