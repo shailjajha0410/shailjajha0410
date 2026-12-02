@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> The journey matters as much as the destination.
+> Don't stop until you're proud.
 <!--QUOTE_END-->
 
 Languages and Tools
