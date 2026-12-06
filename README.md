@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Keep going. You're getting there.
+> Every accomplishment starts with a decision to try.
 <!--QUOTE_END-->
 
 Languages and Tools
