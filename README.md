@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Every accomplishment starts with a decision to try.
+> Push yourself because no one else will do it for you.
 <!--QUOTE_END-->
 
 Languages and Tools
