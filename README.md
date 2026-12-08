@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Push yourself because no one else will do it for you.
+> Keep learning. Keep growing.
 <!--QUOTE_END-->
 
 Languages and Tools
