@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Keep learning. Keep growing.
+> One day or day one. You decide.
 <!--QUOTE_END-->
 
 Languages and Tools
