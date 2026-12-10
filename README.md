@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> One day or day one. You decide.
+> The only limit is the one you set yourself.
 <!--QUOTE_END-->
 
 Languages and Tools
