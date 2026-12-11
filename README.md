@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> The only limit is the one you set yourself.
+> Don't stop until you're proud.
 <!--QUOTE_END-->
 
 Languages and Tools
