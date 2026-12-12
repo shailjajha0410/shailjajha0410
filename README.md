@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Don't stop until you're proud.
+> Keep moving forward.
 <!--QUOTE_END-->
 
 Languages and Tools
