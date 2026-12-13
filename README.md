@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Keep moving forward.
+> Success is the sum of small efforts repeated daily.
 <!--QUOTE_END-->
 
 Languages and Tools
