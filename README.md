@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Success is the sum of small efforts repeated daily.
+> Never stop learning.
 <!--QUOTE_END-->
 
 Languages and Tools
