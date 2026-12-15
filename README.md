@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Never stop learning.
+> Focus on progress, not perfection.
 <!--QUOTE_END-->
 
 Languages and Tools
