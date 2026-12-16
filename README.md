@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Focus on progress, not perfection.
+> Progress over perfection.
 <!--QUOTE_END-->
 
 Languages and Tools
