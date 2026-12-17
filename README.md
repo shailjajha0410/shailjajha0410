@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Progress over perfection.
+> Difficult roads often lead to beautiful destinations.
 <!--QUOTE_END-->
 
 Languages and Tools
