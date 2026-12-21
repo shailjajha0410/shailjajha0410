@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Focus on progress, not perfection.
+> The best way to predict the future is to create it.
 <!--QUOTE_END-->
 
 Languages and Tools
