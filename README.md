@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Keep learning. Keep growing.
+> Success begins with self-belief.
 <!--QUOTE_END-->
 
 Languages and Tools
