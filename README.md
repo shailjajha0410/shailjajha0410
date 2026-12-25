@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Success begins with self-belief.
+> Growth begins outside your comfort zone.
 <!--QUOTE_END-->
 
 Languages and Tools
