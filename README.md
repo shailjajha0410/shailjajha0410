@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Growth begins outside your comfort zone.
+> Don't stop until you're proud.
 <!--QUOTE_END-->
 
 Languages and Tools
