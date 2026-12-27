@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Don't stop until you're proud.
+> Your future is created by what you do today.
 <!--QUOTE_END-->
 
 Languages and Tools
