@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Your future is created by what you do today.
+> Dreams don't work unless you do.
 <!--QUOTE_END-->
 
 Languages and Tools
