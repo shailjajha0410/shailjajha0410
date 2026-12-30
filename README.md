@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Dreams don't work unless you do.
+> Believe in the power of yet.
 <!--QUOTE_END-->
 
 Languages and Tools
