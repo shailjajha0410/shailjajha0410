@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Believe in the power of yet.
+> The harder you work, the luckier you get.
 <!--QUOTE_END-->
 
 Languages and Tools
