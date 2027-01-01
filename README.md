@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> The harder you work, the luckier you get.
+> Every day is a fresh start.
 <!--QUOTE_END-->
 
 Languages and Tools
