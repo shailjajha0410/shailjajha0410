@@ -8,7 +8,7 @@
 
 <!--QUOTE_START-->
 
-> Every day is a fresh start.
+> Don't stop until you're proud.
 <!--QUOTE_END-->
 
 Languages and Tools
